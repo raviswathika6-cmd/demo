@@ -28,3 +28,39 @@ Playwright automation scripts (`web.py` and `playwrite.py`).
    ```bash
    playwright install chromium
    ```
+
+## Project Setup
+
+### 1. Create and activate a virtual environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+On Windows (PowerShell):
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 2. Install dependencies
+
+```bash
+pip install playwright
+playwright install chromium
+```
+
+### 3. Run the automation scripts
+
+Both `web.py` and `playwrite.py` launch Chromium (`headless=False`), navigate to W3Schools, and save screenshots to the `screenshots/` directory:
+
+```bash
+python web.py
+```
+
+or:
+
+```bash
+python playwrite.py
+```
